@@ -1,0 +1,6 @@
+{
+  "name": "LOST KINGDOM: Secrets of an Ancient Civilization",
+  "description": "A 3D third-person action-adventure exploration game set in an ancient jungle civilization of temples, crystal caverns, ruins, and hidden secrets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
